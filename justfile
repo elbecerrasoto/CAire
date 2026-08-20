@@ -5,7 +5,7 @@ format:
     Rscript -e 'styler::style_dir(".")'
 
 # Run the pipeline
-run:
+run: uncompress
     Rscript -e "targets::tar_make()"
 
 # View the pipeline graph (shows what is up-to-date vs outdated)
@@ -20,6 +20,7 @@ meta:
 clean:
     Rscript -e "targets::tar_destroy()"
     rm -rf results/
+    rm -rf data/
 
 # Compress the data directory into a zstd-compressed tarball
 compress:
