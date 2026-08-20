@@ -4,3 +4,9 @@
 .Ruserdata
 
 data/
+
+_targets/
+results/
+
+
+
